@@ -164,11 +164,14 @@ topics:
     exam: true
     notes: Lessons 1–15.
   # Meeting: 2026-12-04
-  - LESSON 16. Datives.
+  - title: LESSONS 16-17. Datives and Genitives.
+    links:
+      - text: Final charts
+        url: files/final-charts.pdf
   # Meeting: 2026-12-07
-  - LESSON 17. Genitives.
+  - Practice.
   # Meeting: 2026-12-08
-  - TBD
+  - Last practice.
 
 # Assignments and other due dates. Each needs a title and a due date;
 # notes and link are optional. Example:
