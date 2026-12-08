@@ -169,7 +169,14 @@ topics:
       - text: Final charts
         url: files/final-charts.pdf
   # Meeting: 2026-12-07
-  - Practice.
+  - title: Practice.
+    links:
+      - text: Final practice paragraphs
+        url: files/final-practice-paras.pdf
+      - text: Blank practice charts
+        url: files/final-charts-blank.pdf
+      - text: Practice charts key
+        url: files/final-charts-key.pdf
   # Meeting: 2026-12-08
   - Last practice.
 
