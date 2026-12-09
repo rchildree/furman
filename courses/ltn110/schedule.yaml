@@ -178,7 +178,10 @@ topics:
       - text: Practice charts key
         url: files/final-charts-key.pdf
   # Meeting: 2026-12-08
-  - Last practice.
+  - title: Last practice.
+    links:
+      - text: Exam 4 key
+        url: files/Pages%20of%20exam4scan.pdf
 
 # Assignments and other due dates. Each needs a title and a due date;
 # notes and link are optional. Example:
